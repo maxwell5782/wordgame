@@ -57,6 +57,10 @@ export function showMenu({ onStart }) {
         el('button', { class: 'btn', type: 'button', onclick: showSound }, '🎵 音樂音效'),
       ),
       el('p', { class: 'help' }, '移動：按住畫面任意處拖曳（電腦也可以用 WASD 或方向鍵）。武器會自動攻擊。'),
+      el('div', { class: 'section-title' }, '更多遊戲'),
+      el('div', { class: 'row' },
+        el('a', { class: 'btn', href: 'games/pirate-diner/' }, '🏴‍☠️ 海賊食堂物語'),
+      ),
     ));
   };
   render();

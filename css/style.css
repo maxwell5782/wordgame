@@ -105,6 +105,7 @@ html, body {
 .btn.huge { font-size: 22px; padding: 14px 28px; }
 .btn.mini { min-height: 32px; padding: 4px 10px; font-size: 13px; border-radius: 8px; }
 .btn.good { background: #1f6b43; border-color: var(--good); }
+a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 
 .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 10px; }
 .row.center { justify-content: center; }
